@@ -20,4 +20,5 @@ Setup:
 A setup guide is included. Message us here if you need help installing or customizing it.
 
 Price: $5
+
 Support: [Open a ticket or message me directly](https://discord.gg/BSZCfjNrUm)
